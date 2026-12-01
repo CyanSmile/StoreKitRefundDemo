@@ -1,0 +1,71 @@
+{
+  "identifier" : "Products",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "¥12.00",
+      "familyShareable" : false,
+      "identifier" : "com.demo.premium_monthly",
+      "localizations" : [
+        {
+          "description" : "月度高级会员订阅，享受所有高级功能",
+          "displayName" : "高级会员（月度）",
+          "locale" : "zh_CN"
+        }
+      ],
+      "productID" : "com.demo.premium_monthly",
+      "referenceName" : "Premium Monthly",
+      "type" : "SUBSCRIPTION"
+    },
+    {
+      "displayPrice" : "¥108.00",
+      "familyShareable" : false,
+      "identifier" : "com.demo.premium_yearly",
+      "localizations" : [
+        {
+          "description" : "年度高级会员订阅，享受所有高级功能，更优惠",
+          "displayName" : "高级会员（年度）",
+          "locale" : "zh_CN"
+        }
+      ],
+      "productID" : "com.demo.premium_yearly",
+      "referenceName" : "Premium Yearly",
+      "type" : "SUBSCRIPTION"
+    },
+    {
+      "displayPrice" : "¥6.00",
+      "familyShareable" : false,
+      "identifier" : "com.demo.remove_ads",
+      "localizations" : [
+        {
+          "description" : "一次性购买，永久移除所有广告",
+          "displayName" : "移除广告",
+          "locale" : "zh_CN"
+        }
+      ],
+      "productID" : "com.demo.remove_ads",
+      "referenceName" : "Remove Ads",
+      "type" : "NON_CONSUMABLE"
+    }
+  ],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_storeKitErrors" : []
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "21482007",
+      "localizations" : [],
+      "name" : "Premium",
+      "subscriptions" : [
+        "com.demo.premium_monthly",
+        "com.demo.premium_yearly"
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}
+
